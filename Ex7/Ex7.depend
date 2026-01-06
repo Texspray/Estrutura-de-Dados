@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1633482596 source:g:\programação\estrutura de dados\ex7\numeroe.cpp
+	"NumeroE.h"
+
+1633482596 g:\programação\estrutura de dados\ex7\numeroe.h
+
+1633482625 source:g:\programação\estrutura de dados\ex7\main.cpp
+	<iostream>
+	"NumeroE.h"
+

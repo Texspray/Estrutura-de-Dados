@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1661467107 source:g:\programação\estrutura de dados\lista1.2\main.cpp
+	<iostream>
+	<stdio.h>
+	"biblio1.h"
+
+1661467132 g:\programação\estrutura de dados\lista1.2\biblio1.h
+

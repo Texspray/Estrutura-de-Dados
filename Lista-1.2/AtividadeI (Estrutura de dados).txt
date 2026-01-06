@@ -1,0 +1,8 @@
+1 - Rotinas são blocos de tarefas que são executados todas as vezes que são chamados.
+2 - tipo_da_rotina NomeRotina(valores){
+	tarefa1	
+	...
+	return 
+	}
+3 - O Código fica mais prático de se navegar e menor, já que podemos usar a rotina a qualquer momento e para diversas aplicações.
+4 - Criar diversas funções pode acarretar em um código mais difícil de concertar conforme o programa cresce. É melhor utilizar rotinas somente quando um determinado algoritimo for muito utilizado no código.

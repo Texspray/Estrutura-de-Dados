@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1633480918 source:g:\programação\estrutura de dados\ex5\main.cpp
+	<iostream>
+	"Parim.h"
+
+1633480907 g:\programação\estrutura de dados\ex5\parim.h
+
+1633480859 source:g:\programação\estrutura de dados\ex5\parim.cpp
+	"ParIm.h"
+
